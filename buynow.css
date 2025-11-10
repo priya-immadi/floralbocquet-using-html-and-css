@@ -1,0 +1,132 @@
+.bgcolor{
+    background-color:rgba(0,0,0,0.92);
+    height:1100px;
+    color:pink;
+    }
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.pd-heading{
+    width:700px;
+    margin-top:0px;
+    margin-left:320px;
+    border:none;
+    border-top:1px solid bisque;
+    text-align: center;
+    
+}
+.delivery{
+    position:absolute;
+    width:550px;
+    height:500px;
+    text-align:center;
+    left:370px;
+    font-size: 28px;
+    margin-top:-960px;
+    background-color:black;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0px 0px 20px 0.10px pink;
+    position:absolute;
+}
+input{
+    width:250px;
+    height: 25px;
+    font-size:18px;
+    border:none;
+    outline:none;
+}
+button{
+    width:250px;
+    height:60px;
+    border-radius:25px;
+    border: none;
+    font-size:20px;
+    margin-top:60px;
+    padding:15px;
+    background-color: black;
+    color: pink;
+    box-shadow:0px 0px 20px 0.5px pink;
+    font-weight:700px;
+}
+button:hover{
+    background-color:white;
+    color:black;
+}
+.del-date{
+    border:1px solid bisque;
+}
+input{
+    border-radius: 15px;
+    height:25px;
+    padding:10px;
+}
+label{
+    color:white;
+}
+
+.return-btn {
+    position: absolute;
+    top: -20px;
+    left: 20px;
+    margin-left: 0; 
+    box-shadow:0px 0px 20px 0.5px pink;
+    border: none;
+    outline:none;
+    width:200px;
+    background-color: black;
+    a{
+    color:pink;}
+}
+.return-btn:hover{
+    background-color: white;
+    a{
+    color:black;}
+}
+a{
+    text-decoration: none;
+}
+.contact{
+  color: white;
+  padding: 15px;
+ 
+}
+h3{
+   margin-left:30px;
+}
+.fs{
+   margin-left:10px;
+}
+.contact ul li{
+  list-style-type: none;
+  font-size: 13px;
+}
+
+.footer{
+  width: 100%;
+  height: 330px;
+  background-color: black;
+  padding: 20px;
+  color: white;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.social-media{
+  a{
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    padding: 8px;
+  }
+}
+
+.flower5{
+  position: absolute;
+  width: 100%;
+  height: 1100px;
+  opacity: 43%;
+  top: 0px;
+  z-index: -1;
+}

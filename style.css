@@ -1,0 +1,146 @@
+.img{
+   /* margin-left:100px;
+   margin-top:-950px; */
+   width: 65%;
+   display: flex;
+   flex-wrap: wrap;
+   img{
+    margin-left: 40px;
+   }
+   position: absolute;
+   top: 200px;
+   left: 20px;
+ 
+}
+
+.quote{
+    color:pink;
+    margin-left:1050px;
+    margin-top:-460px;
+    font-size:25px;
+}
+
+.pd-heading{
+    width:700px;
+    margin-top:0px;
+    margin-left:300px;
+    border:none;
+    border-top:1px solid pink;
+    text-align: center;
+    
+}
+.btn{
+    border-radius:50px;
+    margin-left:140px;
+    padding:20px;
+    font-weight:300px;
+    font-size:20px;
+    background-color: black;
+    a{
+     color: pink;
+     text-decoration: none;
+    }
+   
+}
+.btn:hover{
+    background-color:white;
+    a{
+    color:black;
+}
+}
+.details{
+    color:white;
+    font-size:30px;
+    position: absolute;
+    top: 200px;
+    left:57%;
+    p{
+        margin-top: -35px;
+        margin-left: 15px;
+        font-size: 23px;
+    }
+
+    ul li{
+        font-size: 18px;
+    }
+}
+.specify{
+    font-size:20px;
+    color: pink;
+}
+a{
+    text-decoration: none;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.bgcolor{
+    background-color: rgba(0,0,0,0.92);
+    height:1100px;
+    color:pink;
+    top:0px;
+    }
+
+.return-btn {
+    position: absolute;
+    top: 30px;
+    left: 20px;
+    margin-left: 0; 
+    box-shadow:0px 0px 20px 0.5px pink;
+}
+
+.img1 {
+  width: 300px;
+  height: 350px;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  margin-left: 80px;
+  margin-top: 40px;
+  transition-duration: 0.5s;
+  box-shadow: 0px 0px 20px 0.5px pink;
+ }
+.contact{
+  color: white;
+  padding: 15px;
+ 
+}
+h3{
+   margin-left:30px;
+}
+.fs{
+   margin-left:10px;
+}
+.contact ul li{
+  list-style-type: none;
+  font-size: 13px;
+}
+
+.footer{
+  width: 100%;
+  height: 330px;
+  background-color: black;
+  padding: 20px;
+  color: white;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.social-media{
+  a{
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    padding: 8px;
+  }
+}
+
+.flower5{
+  position: absolute;
+  width: 100%;
+  height: 770px;
+  opacity: 43%;
+  top: 0px;
+  z-index: -1;
+}
